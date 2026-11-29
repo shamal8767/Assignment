@@ -1,0 +1,5 @@
+KMeans_Cluster,Age,DailyRate,DistanceFromHome,Education,EnvironmentSatisfaction,HourlyRate,JobInvolvement,JobLevel,JobSatisfaction,MonthlyIncome,MonthlyRate,NumCompaniesWorked,PercentSalaryHike,PerformanceRating,RelationshipSatisfaction,StockOptionLevel,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager
+0,34.31,803.79,9.08,2.84,2.69,66.81,2.73,1.53,2.72,4359.0,14499.97,2.89,14.12,3.0,2.76,0.76,7.24,2.8,2.76,3.42,1.94,0.77,1.89
+1,36.21,792.67,9.45,3.04,2.82,64.27,2.78,2.09,2.8,6154.73,13924.75,1.8,13.95,3.01,2.59,0.88,11.9,2.88,2.76,10.35,7.5,3.59,7.48
+2,35.37,791.89,9.73,2.82,2.63,66.14,2.7,1.74,2.74,5047.76,13897.23,2.47,21.8,4.0,2.59,0.81,9.25,2.78,2.76,5.78,3.89,1.74,3.75
+3,48.07,822.83,8.67,3.04,2.76,65.12,2.67,4.07,2.65,15433.88,14668.54,3.62,14.81,3.12,2.85,0.76,25.51,2.7,2.76,14.84,7.08,5.14,6.67
